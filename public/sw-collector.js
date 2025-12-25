@@ -189,7 +189,7 @@ self.addEventListener('push', function(event) {
   };
   
   event.waitUntil(
-    self.registration.showNotification('GEMBOK-BILL Collector', options)
+    self.registration.showNotification('MENARA BILLING Collector', options)
   );
 });
 

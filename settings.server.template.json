@@ -20,9 +20,9 @@
   "rx_power_critical": "-37",
   "rx_power_notification_enable": true,
   "rx_power_warning_interval": "36000000",
-  "company_header": "GEMBOK-BILL",
+  "company_header": "MENARA BILLING",
   "footer_info": "Info Hubungi : 081947215703",
-  "app_name": "GEMBOK-BILLING",
+  "app_name": "MENARA BILLING",
   "customerPortalOtp": false,
   "otp_length": "4",
   "otp_expiry_minutes": "5",
@@ -107,7 +107,7 @@
     "log_cleanup_actions": true
   },
   "hotspot_config": {
-    "wifi_name": "GEMBOK-WIFI",
+    "wifi_name": "MENARA-WIFI",
     "hotspot_url": "http://SERVER_IP",
     "hotspot_ip": "SERVER_IP"
   }

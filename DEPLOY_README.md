@@ -1,4 +1,4 @@
-# 🚀 GEMBOK-BILL - Deploy Guide
+# 🚀 MENARA BILLING - Deploy Guide
 
 ## 📋 Quick Deploy
 
@@ -123,4 +123,4 @@ pm2 restart gembok-bill
 
 ---
 
-**GEMBOK-BILL v2.1.1** - WhatsApp Modular + Role System + Network Mapping
+**MENARA BILLING v2.1.1** - WhatsApp Modular + Role System + Network Mapping

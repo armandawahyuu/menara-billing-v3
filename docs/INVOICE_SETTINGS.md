@@ -1,4 +1,4 @@
-# Invoice Settings Configuration - Gembok Bill
+# Invoice Settings Configuration - MENARA BILLING
 
 ## Overview
 Dokumen ini menjelaskan semua field settings yang digunakan untuk mengkustomisasi invoice tanpa perlu restart aplikasi.

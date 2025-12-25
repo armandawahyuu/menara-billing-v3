@@ -245,7 +245,7 @@ node scripts/genieacs-dns-config.js
 
 ```bash
 # Tambahkan ke crontab untuk konfigurasi otomatis setiap jam
-0 * * * * cd /path/to/gembok-bill && node scripts/integrate-genieacs-dns-billing.js --auto
+0 * * * * cd /path/to/menara-billing && node scripts/integrate-genieacs-dns-billing.js --auto
 ```
 
 ### **2. Integration dengan Customer Creation**

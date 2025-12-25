@@ -454,7 +454,7 @@
                        `*Job Number:* ${jobNumber}\n` +
                        `*Status:* Sedang dalam proses\n\n` +
                        `Tim teknisi kami akan menghubungi Anda segera untuk konfirmasi jadwal instalasi.\n\n` +
-                       `_Message otomatis dari sistem GEMBOK_`;
+                       `_Message otomatis dari sistem MENARA BILLING_`;
         
         const whatsappUrl = `https://wa.me/${phone.replace(/\D/g, '')}?text=${encodeURIComponent(message)}`;
         window.open(whatsappUrl, '_blank');
@@ -465,7 +465,7 @@
                        `*Job Number:* ${jobNumber}\n` +
                        `*Status:* <%= job.status === 'scheduled' ? 'Terjadwal' : job.status === 'assigned' ? 'Ditugaskan' : job.status === 'in_progress' ? 'Sedang Proses' : job.status === 'completed' ? 'Selesai' : 'Dibatalkan' %>\n\n` +
                        `Mohon update status job ini sesuai progress instalasi.\n\n` +
-                       `_Message otomatis dari sistem GEMBOK_`;
+                       `_Message otomatis dari sistem MENARA BILLING_`;
         
         const whatsappUrl = `https://wa.me/${phone.replace(/\D/g, '')}?text=${encodeURIComponent(message)}`;
         window.open(whatsappUrl, '_blank');

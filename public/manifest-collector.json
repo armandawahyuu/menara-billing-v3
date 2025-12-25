@@ -1,7 +1,7 @@
 {
-  "name": "GEMBOK-BILL Collector",
+  "name": "MENARA BILLING Collector",
   "short_name": "Collector",
-  "description": "Aplikasi tukang tagih untuk sistem billing GEMBOK-BILL",
+  "description": "Aplikasi tukang tagih untuk sistem billing MENARA BILLING",
   "start_url": "/collector/dashboard",
   "display": "standalone",
   "background_color": "#ffffff",
@@ -57,7 +57,11 @@
       "purpose": "maskable any"
     }
   ],
-  "categories": ["business", "finance", "productivity"],
+  "categories": [
+    "business",
+    "finance",
+    "productivity"
+  ],
   "lang": "id",
   "dir": "ltr",
   "scope": "/collector/",

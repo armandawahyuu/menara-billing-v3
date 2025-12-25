@@ -1,7 +1,7 @@
 {
-  "name": "gembok-bill",
+  "name": "menara-billing",
   "version": "2.1.0",
-  "description": "Sistem Manajemen ISP Terintegrasi dengan WhatsApp Gateway untuk GenieACS, Mikrotik PPPoE, dan Hotspot Management",
+  "description": "MENARA BILLING - Sistem Manajemen ISP Terintegrasi dengan WhatsApp Gateway untuk GenieACS, Mikrotik PPPoE, dan Hotspot Management",
   "main": "app.js",
   "scripts": {
     "start": "node app.js",
@@ -65,7 +65,7 @@
     "nodejs",
     "express"
   ],
-  "author": "GEMBOK Team",
+  "author": "PT WAHYU KREASI DIGITAL",
   "license": "ISC",
   "repository": {
     "type": "git",

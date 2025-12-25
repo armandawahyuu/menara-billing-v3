@@ -10987,3 +10987,5 @@
 [2025-10-24T01:37:50.708Z] [WARN] WhatsApp socket not available for agent notification
 [2025-10-24T01:45:33.872Z] [WARN] No technician group configured for PPPoE notifications
 [2025-10-24T01:47:33.906Z] [WARN] No technician group configured for PPPoE notifications
+[2025-12-25T04:55:33.136Z] [WARN] Monitoring PPPoE connections failed: Koneksi ke Mikrotik gagal
+[2025-12-25T04:56:33.133Z] [WARN] Monitoring PPPoE connections failed: Koneksi ke Mikrotik gagal

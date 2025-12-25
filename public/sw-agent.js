@@ -257,7 +257,7 @@ self.addEventListener('push', function(event) {
   };
   
   event.waitUntil(
-    self.registration.showNotification('GEMBOK-BILL Agent', options)
+    self.registration.showNotification('MENARA BILLING Agent', options)
   );
 });
 

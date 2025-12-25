@@ -1,5 +1,5 @@
 /**
- * GEMBOK-BILLING Mobile Utilities
+ * MENARA BILLING Mobile Utilities
  * Mobile-First Responsive JavaScript Functions
  * ===========================================
  */

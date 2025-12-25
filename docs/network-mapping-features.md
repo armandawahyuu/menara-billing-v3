@@ -1,4 +1,4 @@
-# 🌍 Network Mapping Features - GEMBOK-BILLING
+# 🌍 Network Mapping Features - MENARA BILLING-BILLING
 
 ## 📋 **Overview**
 Network Mapping adalah fitur canggih untuk visualisasi dan analisis jaringan customer ISP secara geografis. Fitur ini memungkinkan admin untuk memonitor distribusi customer, analisis coverage area, dan manajemen koordinat secara real-time.
@@ -299,4 +299,4 @@ npm run test:performance
 
 **Version**: 2.1.0  
 **Last Updated**: 2025-01-27  
-**Author**: GEMBOK-BILLING Team
+**Author**: MENARA BILLING-BILLING Team

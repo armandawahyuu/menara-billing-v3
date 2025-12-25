@@ -29,7 +29,7 @@ This code:
 
 ### 2. Updated Dependencies
 
-The [package.json](file:///e:/gembok-bill211025/package.json) file has been updated to use a more recent version of Baileys:
+The [package.json](file:///e:/menara-billing211025/package.json) file has been updated to use a more recent version of Baileys:
 ```json
 "@whiskeysockets/baileys": "^6.7.35"
 ```
@@ -37,10 +37,10 @@ The [package.json](file:///e:/gembok-bill211025/package.json) file has been upda
 ### 3. Configuration Files Updated
 
 The following files have been updated to include version handling:
-- [config/whatsapp-new.js](file:///e:/gembok-bill211025/config/whatsapp-new.js)
-- [config/whatsapp.js](file:///e:/gembok-bill211025/config/whatsapp.js)
-- [config/whatsapp_backup.js](file:///e:/gembok-bill211025/config/whatsapp_backup.js)
-- [scripts/get-whatsapp-group-id.js](file:///e:/gembok-bill211025/scripts/get-whatsapp-group-id.js)
+- [config/whatsapp-new.js](file:///e:/menara-billing211025/config/whatsapp-new.js)
+- [config/whatsapp.js](file:///e:/menara-billing211025/config/whatsapp.js)
+- [config/whatsapp_backup.js](file:///e:/menara-billing211025/config/whatsapp_backup.js)
+- [scripts/get-whatsapp-group-id.js](file:///e:/menara-billing211025/scripts/get-whatsapp-group-id.js)
 
 ## Testing the Setup
 

@@ -1,7 +1,7 @@
 # 🔗 GenieACS - Network Mapping Integration
 
 ## 📋 **Overview**
-Dokumen ini menjelaskan integrasi lengkap antara sistem GenieACS (ONU Device Management) dengan fitur Network Mapping GEMBOK-BILLING. Integrasi ini memungkinkan admin untuk memvisualisasikan device ONU secara geografis dengan koordinat customer yang terintegrasi.
+Dokumen ini menjelaskan integrasi lengkap antara sistem GenieACS (ONU Device Management) dengan fitur Network Mapping MENARA BILLING-BILLING. Integrasi ini memungkinkan admin untuk memvisualisasikan device ONU secara geografis dengan koordinat customer yang terintegrasi.
 
 ## 🎯 **Tujuan Integrasi**
 
@@ -402,4 +402,4 @@ console.log('Found customer:', customer);
 **Version**: 2.1.0  
 **Last Updated**: 2025-01-27  
 **Integration Status**: ✅ Fully Integrated  
-**Author**: GEMBOK-BILLING Team
+**Author**: MENARA BILLING-BILLING Team

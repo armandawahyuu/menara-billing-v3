@@ -1,8 +1,8 @@
-# Data Management untuk Gembok Bill
+# Data Management untuk MENARA BILLING
 
 ## Struktur Database
 
-Database menggunakan SQLite dan struktur tabel didefinisikan dalam file migrasi di folder [`migrations/`](file:///e:/gembok-bill211025/migrations).
+Database menggunakan SQLite dan struktur tabel didefinisikan dalam file migrasi di folder [`migrations/`](file:///e:/menara-billing211025/migrations).
 
 ## Inisialisasi Data Awal
 
@@ -19,11 +19,11 @@ Ini akan:
 
 ## File Migrasi
 
-Semua file migrasi berada di folder [`migrations/`](file:///e:/gembok-bill211025/migrations) dan dijalankan secara berurutan berdasarkan nama file.
+Semua file migrasi berada di folder [`migrations/`](file:///e:/menara-billing211025/migrations) dan dijalankan secara berurutan berdasarkan nama file.
 
 ## Konfigurasi Environment
 
-Salin file [.env.example](file:///e:/gembok-bill211025/.env.example) ke .env dan sesuaikan nilainya:
+Salin file [.env.example](file:///e:/menara-billing211025/.env.example) ke .env dan sesuaikan nilainya:
 
 ```bash
 cp .env.example .env

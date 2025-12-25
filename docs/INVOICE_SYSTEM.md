@@ -1,7 +1,7 @@
-# Sistem Cetak Invoice - Gembok Bill
+# Sistem Cetak Invoice - MENARA BILLING
 
 ## Overview
-Sistem cetak invoice adalah fitur utama aplikasi Gembok Bill yang memungkinkan admin untuk mencetak dan mengunduh invoice dalam format yang dapat dicetak atau PDF.
+Sistem cetak invoice adalah fitur utama aplikasi MENARA BILLING yang memungkinkan admin untuk mencetak dan mengunduh invoice dalam format yang dapat dicetak atau PDF.
 
 ## Fitur Utama
 

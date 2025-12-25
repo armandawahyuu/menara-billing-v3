@@ -9,17 +9,17 @@ The application was using a hardcoded fallback version `[2, 3000, 1025190524]` w
 ## Solution Implemented
 
 ### 1. Updated Baileys Library Version
-- Updated from `^6.7.17` to `^6.7.35` in [package.json](file:///e:/gembok-bill211025/package.json)
+- Updated from `^6.7.17` to `^6.7.35` in [package.json](file:///e:/menara-billing211025/package.json)
 - This ensures we're using a more recent version with better WhatsApp Web compatibility
 
 ### 2. Implemented Dynamic Version Fetching
 Modified all WhatsApp configuration files to automatically fetch the latest compatible WhatsApp Web version:
 
 **Files Updated:**
-- [config/whatsapp-new.js](file:///e:/gembok-bill211025/config/whatsapp-new.js)
-- [config/whatsapp.js](file:///e:/gembok-bill211025/config/whatsapp.js)
-- [config/whatsapp_backup.js](file:///e:/gembok-bill211025/config/whatsapp_backup.js)
-- [scripts/get-whatsapp-group-id.js](file:///e:/gembok-bill211025/scripts/get-whatsapp-group-id.js)
+- [config/whatsapp-new.js](file:///e:/menara-billing211025/config/whatsapp-new.js)
+- [config/whatsapp.js](file:///e:/menara-billing211025/config/whatsapp.js)
+- [config/whatsapp_backup.js](file:///e:/menara-billing211025/config/whatsapp_backup.js)
+- [scripts/get-whatsapp-group-id.js](file:///e:/menara-billing211025/scripts/get-whatsapp-group-id.js)
 
 **Code Added:**
 ```javascript
@@ -33,10 +33,10 @@ version: await fetchLatestBaileysVersion().catch(() => [2, 3000, 1023223821])
 Added helpful scripts for version management and testing:
 
 **New Files:**
-- [scripts/check-whatsapp-version.js](file:///e:/gembok-bill211025/scripts/check-whatsapp-version.js) - Checks current WhatsApp Web version
-- [scripts/test-whatsapp-connection.js](file:///e:/gembok-bill211025/scripts/test-whatsapp-connection.js) - Tests WhatsApp connection
-- [WHATSAPP_SETUP.md](file:///e:/gembok-bill211025/WHATSAPP_SETUP.md) - Documentation for WhatsApp setup
-- [WHATSAPP_FIX_SUMMARY.md](file:///e:/gembok-bill211025/WHATSAPP_FIX_SUMMARY.md) - This summary file
+- [scripts/check-whatsapp-version.js](file:///e:/menara-billing211025/scripts/check-whatsapp-version.js) - Checks current WhatsApp Web version
+- [scripts/test-whatsapp-connection.js](file:///e:/menara-billing211025/scripts/test-whatsapp-connection.js) - Tests WhatsApp connection
+- [WHATSAPP_SETUP.md](file:///e:/menara-billing211025/WHATSAPP_SETUP.md) - Documentation for WhatsApp setup
+- [WHATSAPP_FIX_SUMMARY.md](file:///e:/menara-billing211025/WHATSAPP_FIX_SUMMARY.md) - This summary file
 
 ### 4. Updated Package Scripts
 Added new npm scripts for easier management:

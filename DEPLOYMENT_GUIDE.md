@@ -1,6 +1,6 @@
-# Panduan Deployment Gembok Bill
+# Panduan Deployment MENARA BILLING
 
-Dokumen ini menjelaskan cara melakukan deployment aplikasi Gembok Bill di server baru dengan data fresh.
+Dokumen ini menjelaskan cara melakukan deployment aplikasi MENARA BILLING di server baru dengan data fresh.
 
 ## Prasyarat
 
@@ -12,7 +12,7 @@ Dokumen ini menjelaskan cara melakukan deployment aplikasi Gembok Bill di server
 ## Struktur Project
 
 ```
-gembok-bill/
+menara-billing/
 ├── app.js                  # Entry point aplikasi
 ├── package.json            # Dependensi dan script
 ├── config/                 # File konfigurasi
@@ -31,7 +31,7 @@ gembok-bill/
 
 ```bash
 git clone <url-repository-anda>
-cd gembok-bill
+cd menara-billing
 ```
 
 ### 2. Instal Dependensi
@@ -42,7 +42,7 @@ npm install
 
 ### 3. Konfigurasi Environment
 
-Salin file [.env.example](file:///e:/gembok-bill211025/.env.example) ke .env:
+Salin file [.env.example](file:///e:/menara-billing211025/.env.example) ke .env:
 
 ```bash
 cp .env.example .env
@@ -81,7 +81,7 @@ npm run setup
 ```
 
 Script ini akan:
-1. Menjalankan semua file migrasi di folder [migrations/](file:///e:/gembok-bill211025/migrations)
+1. Menjalankan semua file migrasi di folder [migrations/](file:///e:/menara-billing211025/migrations)
 2. Membuat struktur tabel yang diperlukan
 3. Membuat data awal yang diperlukan
 
@@ -113,7 +113,7 @@ npm run dev
 
 ## Migrasi Data (Jika Diperlukan)
 
-Jika Anda memiliki data dari sistem lama, Anda dapat menggunakan file migrasi di folder [data/backup/](file:///e:/gembok-bill211025/data/backup/) untuk mengimpor data.
+Jika Anda memiliki data dari sistem lama, Anda dapat menggunakan file migrasi di folder [data/backup/](file:///e:/menara-billing211025/data/backup/) untuk mengimpor data.
 
 ## Update dan Maintenance
 
